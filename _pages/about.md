@@ -18,10 +18,10 @@ I received a B.A. in Mathematics and Physics (double major) from [Johns Hopkins 
 Research interests
 ======
 
-* **Moduli problems in algebraic geometry:** curves and their covers; spin curves, theta characteristics and Prym varieties; Higgs bundles and local systems; derived moduli and deformation theory
+* **Homotopy theory:** functorial field theories; motivic homotopy theory and hermitian K-theory; trace methods (topological Hochschild and cyclic homology)
+* **Derived algebraic geometry:** formal moduli problems and deformation theory
 * **$p$-adic geometry:** prismatic and syntomic cohomology; prismatization
-* **Arithmetic of curves and number rings:** class groups; genus-two curves and their maps to elliptic curves
-* **Homotopy theory:** functorial field theories; motivic homotopy theory and hermitian K-theory; trace methods (topological Hochschild and cyclic homology); formal moduli problems
+* **Moduli problems in algebraic geometry:** Higgs bundles and local systems; covers of curves
 
 Contact
 ======
