@@ -13,6 +13,6 @@ order: 3
 
 Given left exact functors $F$ and $G$ between abelian categories with enough injectives, such that $F$ sends injective objects to $G$-acyclic objects, the Grothendieck spectral sequence computes the right derived functors of $G \circ F$ from those of $F$ and $G$. This note reviews derived functors and the spectral sequence of a filtered complex, builds the Grothendieck spectral sequence from a Cartan–Eilenberg resolution, and derives the five-term exact sequence. It then specializes to the Leray, Lyndon–Hochschild–Serre, and change-of-rings spectral sequences, with explicit computations including examples with nonzero differentials.
 
-This note is a revised version of a paper written in Spring 2024 as the final project for a second-semester course in algebraic topology at Johns Hopkins. The revised notes were used for a talk in the [Informal Geometry/Topology Seminar](/talks/2026-10-14-grothendieck-spectral-sequence) at LSU in Fall 2026.
+This note is a revised version of a paper written in Spring 2024 as the final project for a second-semester course in algebraic topology at Johns Hopkins. The revised notes were used for a talk in the [Informal Geometry/Topology Seminar](/talks/) at LSU in Fall 2026.
 
 [Download PDF](/files/grothendieck-spectral-sequence.pdf)
