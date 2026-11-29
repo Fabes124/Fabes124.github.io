@@ -18,10 +18,10 @@ I received a B.A. in Mathematics and Physics (double major) from [Johns Hopkins 
 Research interests
 ======
 
-* **Homotopy theory:** functorial field theories; motivic homotopy theory and hermitian K-theory; trace methods (topological Hochschild and cyclic homology)
 * **Derived algebraic geometry:** formal moduli problems and deformation theory
 * **$p$-adic geometry:** prismatic and syntomic cohomology; prismatization
 * **Moduli problems in algebraic geometry:** Higgs bundles and local systems; covers of curves
+* **Homotopy theory:** functorial field theories; motivic homotopy theory and K-theory; trace methods (topological Hochschild and cyclic homology)
 
 Contact
 ======
