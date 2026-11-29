@@ -7,13 +7,13 @@ redirect_from:
   - /about.html
 ---
 
-I'm a PhD student in mathematics at [Louisiana State University](https://www.math.lsu.edu/), where I work with Jerome Hoffman, Fang-Ting Tu, and Scott Baldridge. I work on the algebraic and arithmetic geometry of curves: their covers, their moduli, and the parallel questions in number theory.
+I'm a PhD student in mathematics at [Louisiana State University](https://www.math.lsu.edu/), where I work with Jerome Hoffman, Fang-Ting Tu, and Scott Baldridge. My interests are in moduli spaces and stacks, derived algebraic geometry, $p$-adic geometry, and homotopy theory.
 
-My current work began with a question from topology. A two-dimensional topological quantum field theory is the same thing as a commutative Frobenius algebra, and I wanted to know what such a structure looks like when it is spread out over an algebraic curve. The answer turns out to be a geometric object: a cover of the curve whose canonical bundle is trivial. I call these K-trivial covers. Classifying them leads into the classical geometry of curves, and theta characteristics, spin curves and Prym varieties all appear in the answer.
+My work so far follows one question: when does an algebra over a base more complicated than a field carry a Frobenius structure? A commutative Frobenius algebra is the same thing as a two-dimensional topological quantum field theory. At Johns Hopkins I studied these algebras over Dedekind domains, in a paper with Mee Seong Im and Mikhail Khovanov. At LSU I studied them over algebraic curves, where they turn out to be covers of the curve with trivial canonical bundle, and the question becomes one about the moduli of such covers. With Sabrina Jia I study the same objects over rings of integers, and separately, with Fang-Ting Tu, genus-two curves that map to elliptic curves.
 
-The same idea makes sense in number theory, where a ring of integers plays the role of the curve. In joint work with Sabrina Jia, the questions there become ones about ideal class groups and how ideal classes behave in towers of number fields. Separately, with Fang-Ting Tu, I construct explicit curves of genus two that cover elliptic curves.
+That work has shaped what I want to do next. The moduli spaces I met are singular in ways I had to work out case by case, and derived geometry explains those singularities uniformly. I am now learning that framework, starting with the cotangent complex and formal moduli problems. I want to ask the same questions in mixed characteristic, where prismatic cohomology is the natural tool and the cohomology of a scheme is computed on an associated stack. I am also interested in homotopy theory; my expository notes on the homotopy groups of spheres and on the Grothendieck spectral sequence are on the [research page](/publications/).
 
-I received a B.A. in Mathematics and Physics (double major) from [Johns Hopkins University](https://www.jhu.edu/) in 2025, where I wrote my first paper with Mee Seong Im and Mikhail Khovanov.
+I received a B.A. in Mathematics and Physics (double major) from [Johns Hopkins University](https://www.jhu.edu/) in 2025.
 
 Research interests
 ======
